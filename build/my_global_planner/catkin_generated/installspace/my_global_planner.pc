@@ -1,0 +1,8 @@
+prefix=/home/jaden/catkin_ws/install
+
+Name: my_global_planner
+Description: Description of my_global_planner
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lmy_global_planner
+Requires: costmap_2d geometry_msgs nav_core nav_msgs pluginlib roscpp tf
